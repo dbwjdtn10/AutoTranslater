@@ -1,0 +1,5 @@
+Artificial intelligence has made remarkable progress in recent years. The advancement in natural language processing has dramatically improved the quality of machine translation.
+
+In the past, simple rule-based translation was the norm, but now translations powered by large language models are approaching human-level quality. This technological progress is significantly reducing barriers to global communication.
+
+Looking ahead, AI translation technology is expected to continue evolving, supporting more languages and improving translation quality across specialized domains.
